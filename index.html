@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santana Fotografia | Fotografia Profissional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+            margin-top: 64px;
+        }
+        .service-card {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.4s ease-out;
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.2);
+        }
+        .service-card img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+        .service-card-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 32px;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: #fff;
+        }
+        .service-card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .service-card-desc {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .service-card .btn {
+            position: absolute;
+            bottom: 32px;
+            right: 32px;
+        }
+        @media (max-width: 768px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header scrolled" id="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Santana Fotografia</a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <a href="#contato" class="btn btn-outline header-cta">Solicitar Orçamento</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-nav" id="mobileNav">
+        <ul class="mobile-nav-list">
+            <li><a href="#servicos" class="mobile-nav-link">Serviços</a></li>
+            <li><a href="#sobre" class="mobile-nav-link">Sobre</a></li>
+            <li><a href="#contato" class="mobile-nav-link">Contato</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80" alt="Fotografia profissional" class="hero-image">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">Capturando Momentos que Duram Para Sempre</h1>
+                <p class="hero-subtitle">Fotografia profissional com olhar artístico e sensibilidade única</p>
+            </div>
+            <div class="scroll-indicator" id="scrollIndicator" onclick="document.getElementById('servicos').scrollIntoView({behavior:'smooth'})">
+                <span>Descobrir mais</span>
+                <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 9l6 6 6-6"/>
+                </svg>
+            </div>
+        </section>
+
+        <section class="pacotes" id="servicos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Nossos Serviços</span>
+                    <h2 class="section-title">Escolha o serviço perfeito</h2>
+                </div>
+                
+                <div class="services-grid">
+                    <a href="casamento.html" class="service-card">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Casamentos">
+                        <div class="service-card-overlay">
+                            <h3 class="service-card-title">Casamentos</h3>
+                            <p class="service-card-desc">Cobertura completa do seu grande dia</p>
+                        </div>
+                    </a>
+                    
+                    <a href="debutante.html" class="service-card">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&q=80" alt="Debutantes">
+                        <div class="service-card-overlay">
+                            <h3 class="service-card-title">Debutantes</h3>
+                            <p class="service-card-desc">A noite mágica dos 15 anos</p>
+                        </div>
+                    </a>
+                    
+                    <a href="aniversario.html" class="service-card">
+                        <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=800&q=80" alt="Aniversários">
+                        <div class="service-card-overlay">
+                            <h3 class="service-card-title">Aniversários</h3>
+                            <p class="service-card-desc">Festas divertidas e inesquecíveis</p>
+                        </div>
+                    </a>
+                    
+                    <a href="batizado.html" class="service-card">
+                        <img src="https://images.unsplash.com/photo-1519810755548-39dbc094bdc3?w=800&q=80" alt="Batizados">
+                        <div class="service-card-overlay">
+                            <h3 class="service-card-title">Batizados</h3>
+                            <p class="service-card-desc">Momentos sagrados em família</p>
+                        </div>
+                    </a>
+                    
+                    <a href="ensaio.html" class="service-card">
+                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80" alt="Ensaios">
+                        <div class="service-card-overlay">
+                            <h3 class="service-card-title">Ensaios</h3>
+                            <p class="service-card-desc">Sessões fotográficas personalizadas</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="sobre" id="sobre">
+            <div class="container">
+                <div class="sobre-grid">
+                    <div class="sobre-image-wrapper">
+                        <img src="sbm/1.jpeg" alt="Fotógrafa profissional" class="sobre-image">
+                    </div>
+                    <div class="sobre-content">
+                        <span class="section-label">Sobre Mim</span>
+                        <h2 class="section-title">Cada história merece ser contada com beleza</h2>
+                        <p class="sobre-text">Com mais de 10 anos de experiência em fotografia de eventos, minha missão é capturar a essência de cada momento. Não apenas fotos, mas memórias que vocêirão mostrar para seus filhos.</p>
+                        <p class="sobre-text">Meu estilo combina fotojornalismo documental com uma estética artística refinada, criando imagens que são ao mesmo tempo autênticas e atemporais.</p>
+                        <div class="sobre-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contato" id="contato">
+            <div class="container">
+                <div class="contato-grid">
+                    <div class="contato-info">
+                        <span class="section-label">Contato</span>
+                        <h2 class="section-title">Vamos criar algo bonito juntos?</h2>
+                        <p class="contato-text">Estou animada para ouvir sua história. Conte-me sobre seu evento ou sessão desejada, e vamos começar a planejar memórias incredíveis.</p>
+                        <div class="contato-details">
+                            <div class="contact-item">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                <span>santanaphotografia@gmail.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                <span>(77) 99169-7637</span>
+                            </div>
+                            <div class="contact-item">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                <span>Tauape-BA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Santana Fotografia</a>
+                    <p class="footer-tagline">Fotografia que conta histórias</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Santana Fotografia. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
